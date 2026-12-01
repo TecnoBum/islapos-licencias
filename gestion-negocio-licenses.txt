@@ -1,0 +1,4 @@
+# Licencias validas - Aplicacion de gestion de negocio
+# Formato: hash|plan|vencimiento|dispositivos
+# Solo huellas FNV-1a hex. Sin codigos en claro ni datos personales.
+# Las licencias revocadas o suspendidas no aparecen en esta lista.
