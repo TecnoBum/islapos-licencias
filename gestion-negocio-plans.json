@@ -1,1 +1,91 @@
-{"plans":[{"badgeNew":false,"deviceLimit":1,"durationDays":30,"durationLabel":"1 mes","id":1,"modules":["Ventas TPV","Inventario"],"name":"Básico","newUntil":"","order":1,"period":"mensual","priceCup":1500,"userLimit":2,"visible":true},{"badgeNew":false,"deviceLimit":3,"durationDays":30,"durationLabel":"1 mes","id":2,"modules":["Ventas TPV","Inventario","Compras","Clientes CRM","Reportes"],"name":"Profesional","newUntil":"","order":2,"period":"mensual","priceCup":3500,"userLimit":5,"visible":true},{"badgeNew":false,"deviceLimit":10,"durationDays":30,"durationLabel":"1 mes","id":3,"modules":["Ventas TPV","Inventario","Compras","Clientes CRM","Reportes","Contabilidad","Nómina","Multi-almacén"],"name":"Empresa","newUntil":"","order":3,"period":"mensual","priceCup":8000,"userLimit":20,"visible":true},{"badgeNew":false,"deviceLimit":3,"durationDays":365,"durationLabel":"1 año","id":4,"modules":["Ventas TPV","Inventario","Compras","Clientes CRM","Reportes"],"name":"Profesional Anual","newUntil":"","order":4,"period":"anual","priceCup":35000,"userLimit":5,"visible":true}],"updatedAt":"2026-12-01T22:56:08.407Z","version":3}
+{
+  "version": 4,
+  "updatedAt": "2026-12-01T23:58:40.159Z",
+  "plans": [
+    {
+      "id": 1,
+      "name": "Básico",
+      "priceCup": 1500,
+      "period": "mensual",
+      "durationDays": 30,
+      "durationLabel": "1 mes",
+      "deviceLimit": 1,
+      "userLimit": 2,
+      "modules": [
+        "Ventas TPV",
+        "Inventario"
+      ],
+      "order": 1,
+      "visible": true,
+      "badgeNew": false,
+      "newUntil": ""
+    },
+    {
+      "id": 2,
+      "name": "Profesional",
+      "priceCup": 3500,
+      "period": "mensual",
+      "durationDays": 30,
+      "durationLabel": "1 mes",
+      "deviceLimit": 3,
+      "userLimit": 5,
+      "modules": [
+        "Ventas TPV",
+        "Inventario",
+        "Compras",
+        "Clientes CRM",
+        "Reportes"
+      ],
+      "order": 2,
+      "visible": true,
+      "badgeNew": false,
+      "newUntil": ""
+    },
+    {
+      "id": 3,
+      "name": "Empresa",
+      "priceCup": 8000,
+      "period": "mensual",
+      "durationDays": 30,
+      "durationLabel": "1 mes",
+      "deviceLimit": 10,
+      "userLimit": 20,
+      "modules": [
+        "Ventas TPV",
+        "Inventario",
+        "Compras",
+        "Clientes CRM",
+        "Reportes",
+        "Contabilidad",
+        "Nómina",
+        "Multi-almacén"
+      ],
+      "order": 3,
+      "visible": true,
+      "badgeNew": false,
+      "newUntil": ""
+    },
+    {
+      "id": 4,
+      "name": "Profesional Anual",
+      "priceCup": 35000,
+      "period": "anual",
+      "durationDays": 365,
+      "durationLabel": "1 año",
+      "deviceLimit": 3,
+      "userLimit": 5,
+      "modules": [
+        "Ventas TPV",
+        "Inventario",
+        "Compras",
+        "Clientes CRM",
+        "Reportes"
+      ],
+      "order": 4,
+      "visible": true,
+      "badgeNew": false,
+      "newUntil": ""
+    }
+  ],
+  "promotions": []
+}
