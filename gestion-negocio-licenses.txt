@@ -2,3 +2,5 @@
 # Formato: hash|plan|vencimiento|dispositivos
 # Solo huellas FNV-1a hex. Sin codigos en claro ni datos personales.
 # Las licencias revocadas o suspendidas no aparecen en esta lista.
+
+5342742b52fda8bbda7f37e4b61757b1c0aebb54c0661c791fe84964394ce467|1|2026-12-30|1
