@@ -42,10 +42,9 @@
 <p class="footer">IslaPOS · TecnoBum</p>
 </main>
 <script>
-const chunks=6;const btn=document.getElementById('downloadBtn');
+const btn=document.getElementById('downloadBtn');
 async function loadCount(){try{const r=await fetch('/api/count',{cache:'no-store'});const d=await r.json();document.getElementById('totalDownloads').textContent=Number(d.total||0).toLocaleString('es');document.getElementById('todayDownloads').textContent=Number(d.today||0).toLocaleString('es');}catch(e){document.getElementById('totalDownloads').textContent='0';document.getElementById('todayDownloads').textContent='0';}}
-function b64ToBytes(b64){const bin=atob(b64);const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return bytes;}
-btn.addEventListener('click',async()=>{btn.disabled=true;btn.textContent='Preparando descarga…';try{fetch('/api/count',{method:'POST'}).then(loadCount).catch(()=>{});let b64='';for(let i=1;i<=chunks;i++){const name=String(i).padStart(3,'0');const r=await fetch('/apk/chunk-'+name+'.txt');if(!r.ok)throw new Error('chunk');b64+=(await r.text()).trim();}const blob=new Blob([b64ToBytes(b64)],{type:'application/vnd.android.package-archive'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='islapos-1.11.0.apk';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);btn.textContent='Descargar IslaPOS';}catch(e){btn.textContent='Reintentar descarga';}finally{btn.disabled=false;}});
+btn.addEventListener('click',()=>{fetch('/api/count',{method:'POST',keepalive:true}).catch(()=>{});window.location.href='https://github.com/TecnoBum/islapos-licencias/releases/download/v1.11.0/islapos-1.11.0.apk';});
 loadCount();
 </script>
 </body>
